@@ -39,4 +39,4 @@
 
 * [Телеграмм бот приюта для животных (документация)](https://github.com/SergeiMakrushin/animalShelterInfobot/wiki/Телеграмм-бот-приюта-для-животных-(документация))
 
-   * 
+   ![ авы](https://github.com/SergeiMakrushin/animalShelterInfobot/wiki/Структура-проекта)
