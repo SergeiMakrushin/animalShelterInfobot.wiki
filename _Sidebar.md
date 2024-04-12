@@ -37,3 +37,4 @@
    * [Встреча-ретроспектива-проекта](https://github.com/SergeiMakrushin/animalShelterInfobot/wiki/Встреча-ретроспектива-проекта)
    * [Встреча-ретроспектива-проекта таблица](https://github.com/users/SergeiMakrushin/projects/7/views/1?visibleFields=%5B%22Title%22%2C%22Assignees%22%2C85996131%2C85996173%2C85996225%5D)
 
+* [Телеграмм бот приюта для животных (документация)]()
